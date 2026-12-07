@@ -1,0 +1,16 @@
+{
+  "retailer_id": "R001",
+  "version": "vc895f1d3",
+  "method": "random_forest",
+  "artifact_path": "artifacts\\models\\R001\\vc895f1d3.joblib",
+  "metrics": {
+    "mae": 1.6179166666666664,
+    "rmse": 3.725907607550139,
+    "wape": 0.6544382022471908,
+    "bias": -0.28708333333333336,
+    "mae_train": 0.5464930555555556
+  },
+  "status": "completed",
+  "registered_at": "2026-12-07T12:25:40.301178+00:00",
+  "active": true
+}

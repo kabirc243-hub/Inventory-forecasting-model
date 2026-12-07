@@ -1,0 +1,41 @@
+{
+  "method": "random_forest",
+  "metrics": {
+    "mae": 1.2172222222222224,
+    "rmse": 2.6258829202976877,
+    "wape": 0.5654193548387098,
+    "bias": -0.000833333333333331,
+    "mae_train": 0.6792361111111112
+  },
+  "features": [
+    "lag_1",
+    "lag_2",
+    "lag_3",
+    "lag_7",
+    "lag_14",
+    "lag_21",
+    "lag_28",
+    "lag_30",
+    "lag_60",
+    "rolling_mean_3",
+    "rolling_mean_7",
+    "rolling_mean_14",
+    "rolling_mean_30",
+    "rolling_std_7",
+    "rolling_min_7",
+    "rolling_max_7",
+    "ewma_7",
+    "day_of_week",
+    "day_of_month",
+    "week_of_year",
+    "month",
+    "quarter",
+    "is_weekend",
+    "month_start",
+    "month_end",
+    "dow_sin",
+    "dow_cos",
+    "month_sin",
+    "month_cos"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "retailer_id": "R002",
+  "version": "veaa5d105",
+  "method": "random_forest",
+  "artifact_path": "artifacts\\models\\R002\\veaa5d105.joblib",
+  "metrics": {
+    "mae": 1.2172222222222224,
+    "rmse": 2.6258829202976877,
+    "wape": 0.5654193548387098,
+    "bias": -0.000833333333333331,
+    "mae_train": 0.6792361111111112
+  },
+  "status": "completed",
+  "registered_at": "2026-12-07T12:21:23.100408+00:00",
+  "active": false
+}

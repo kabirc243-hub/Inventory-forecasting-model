@@ -1,0 +1,7 @@
+retailer_id,product_id,product_name,sku,category,unit_of_measure,selling_price,purchase_cost,minimum_order_quantity,order_multiple,active
+R001,P001,Whole Milk,SKU-P001,Dairy,Litre,60.0,42.0,10,5,True
+R001,P002,Brown Bread,SKU-P002,Bakery,Pack,45.0,28.0,10,5,True
+R001,P003,Basmati Rice,SKU-P003,Staples,kg,120.0,82.0,10,5,True
+R002,P001,Whole Milk,SKU-P001,Dairy,Litre,60.0,42.0,10,5,True
+R002,P002,Brown Bread,SKU-P002,Bakery,Pack,45.0,28.0,10,5,True
+R002,P003,Basmati Rice,SKU-P003,Staples,kg,120.0,82.0,10,5,True
